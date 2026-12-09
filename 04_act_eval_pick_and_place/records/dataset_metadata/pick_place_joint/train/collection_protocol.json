@@ -1,0 +1,16 @@
+{
+  "task": "pick_place",
+  "split": "train",
+  "seed": 20,
+  "demo_source": "keyboard_teleoperation",
+  "image_shape": [
+    256,
+    256,
+    3
+  ],
+  "fps": 50,
+  "state_action_shape": [
+    7
+  ],
+  "source_xy_jitter_m": 0.015
+}

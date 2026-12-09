@@ -1,0 +1,4 @@
+lerobot==0.3.3
+mujoco==3.3.3
+pin==3.4.0
+matplotlib>=3.8

@@ -1,0 +1,11 @@
+{
+  "task": "pick_place",
+  "seed": 17,
+  "train_root": "../dataset/pick_place_joint/train",
+  "val_root": "../dataset/pick_place_joint/val",
+  "train_episodes": 30,
+  "additional_epochs": 20,
+  "start_epoch": 0,
+  "validation_selection": "minimum validation joint MAE (rad)",
+  "note": "validation loss is not a simulator task success rate"
+}

@@ -1,0 +1,12 @@
+<mujoco model="ball">
+  <asset>
+    <material name="green_ball" rgba="0.2 1.0 0.2 1"/>
+  </asset>
+
+  <worldbody>
+    <body name="ball" pos="0.1 -0.65 0.4">
+      <joint type="free"/>
+      <geom name="ball_geom" type="sphere" size="0.03" density="1000" material="green_ball"/>
+    </body>
+  </worldbody>
+</mujoco>

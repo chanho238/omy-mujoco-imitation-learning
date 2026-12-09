@@ -1,0 +1,4 @@
+<mujoco model="OMY ball pick and place">
+  <include file="robotis_omy/scene.xml"/>
+  <include file="object/pick_place.xml"/>
+</mujoco>

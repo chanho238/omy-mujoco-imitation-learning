@@ -1,0 +1,346 @@
+{
+  "episodes": [
+    {
+      "episode": 0,
+      "frames": 38,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_label": "center",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "38"
+      }
+    },
+    {
+      "episode": 1,
+      "frames": 51,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        -0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "51"
+      }
+    },
+    {
+      "episode": 2,
+      "frames": 43,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_plus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "43"
+      }
+    },
+    {
+      "episode": 3,
+      "frames": 53,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        0.0,
+        -0.05000000074505806,
+        0.0
+      ],
+      "position_label": "y_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "53"
+      }
+    },
+    {
+      "episode": 4,
+      "frames": 55,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        0.05000000074505806,
+        -0.05000000074505806,
+        0.0
+      ],
+      "position_label": "diagonal",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "55"
+      }
+    },
+    {
+      "episode": 5,
+      "frames": 261,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.00041899678763002157,
+      "drawer_max": 0.0032362958882004023,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_label": "center",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "261"
+      }
+    },
+    {
+      "episode": 6,
+      "frames": 37,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": -0.0012341235997155309,
+      "drawer_max": 0.0011456452775746584,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_label": "center",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "37"
+      }
+    },
+    {
+      "episode": 7,
+      "frames": 35,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": -0.003499397076666355,
+      "drawer_max": 0.0,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_label": "center",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "35"
+      }
+    },
+    {
+      "episode": 8,
+      "frames": 143,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.10916921496391296,
+      "drawer_max": 0.10916921496391296,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_label": "center",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "143"
+      }
+    },
+    {
+      "episode": 9,
+      "frames": 134,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        -0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "134"
+      }
+    },
+    {
+      "episode": 10,
+      "frames": 180,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": -0.0001989827142097056,
+      "drawer_max": 0.0,
+      "position": [
+        -0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "180"
+      }
+    },
+    {
+      "episode": 11,
+      "frames": 5,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0,
+      "drawer_max": 0.0,
+      "position": [
+        -0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "5"
+      }
+    },
+    {
+      "episode": 12,
+      "frames": 158,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.15339168906211853,
+      "drawer_max": 0.1534011960029602,
+      "position": [
+        -0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "158"
+      }
+    },
+    {
+      "episode": 13,
+      "frames": 127,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.0008499815012328327,
+      "drawer_max": 0.0014966679736971855,
+      "position": [
+        0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_plus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "127"
+      }
+    },
+    {
+      "episode": 14,
+      "frames": 144,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.15709932148456573,
+      "drawer_max": 0.1570999175310135,
+      "position": [
+        0.05000000074505806,
+        0.0,
+        0.0
+      ],
+      "position_label": "x_plus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "episode": 15,
+      "frames": 203,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.15964676439762115,
+      "drawer_max": 0.1598096489906311,
+      "position": [
+        0.0,
+        -0.05000000074505806,
+        0.0
+      ],
+      "position_label": "y_minus",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "203"
+      }
+    },
+    {
+      "episode": 16,
+      "frames": 355,
+      "video_frames_match": true,
+      "drawer_start": 0.0,
+      "drawer_end": 0.1571359932422638,
+      "drawer_max": 0.15729190409183502,
+      "position": [
+        0.05000000074505806,
+        -0.05000000074505806,
+        0.0
+      ],
+      "position_label": "diagonal",
+      "video": {
+        "width": 256,
+        "height": 256,
+        "r_frame_rate": "50",
+        "nb_read_frames": "355"
+      }
+    }
+  ],
+  "total_episodes": 17,
+  "total_frames": 2022
+}

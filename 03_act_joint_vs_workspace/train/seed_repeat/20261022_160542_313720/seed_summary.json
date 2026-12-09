@@ -1,0 +1,149 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "records": [
+    {
+      "space": "joint",
+      "seed": 42,
+      "best_step": 400,
+      "validation_L1": 0.1454164920514813,
+      "position_mm": 29.09617088535024,
+      "rotation_deg": 3.1468408369882725,
+      "gripper_mae": 0.05177705089632183,
+      "run_dir": "./train/extended/paired/joint_lr_low_20261022_064836_20cdfc"
+    },
+    {
+      "space": "workspace",
+      "seed": 42,
+      "best_step": 900,
+      "validation_L1": 0.16727618337020436,
+      "position_mm": 29.36114862086723,
+      "rotation_deg": 0.041221347024217696,
+      "gripper_mae": 0.07968537059763477,
+      "run_dir": "./train/extended/paired/workspace_lr_low_20261022_071841_8617cf"
+    },
+    {
+      "space": "joint",
+      "seed": 43,
+      "best_step": 600,
+      "validation_L1": 0.13232482392287323,
+      "position_mm": 40.391870179650304,
+      "rotation_deg": 5.06506292296589,
+      "gripper_mae": 0.05826900615959588,
+      "run_dir": "./train/extended/paired/joint_lr_low_20261022_150756_8488e5"
+    },
+    {
+      "space": "workspace",
+      "seed": 43,
+      "best_step": 600,
+      "validation_L1": 0.2294419820379548,
+      "position_mm": 29.923974225518315,
+      "rotation_deg": 0.0683107856015128,
+      "gripper_mae": 0.06513352444679374,
+      "run_dir": "./train/extended/paired/workspace_lr_low_20261022_152129_9728cf"
+    },
+    {
+      "space": "joint",
+      "seed": 44,
+      "best_step": 1000,
+      "validation_L1": 0.12449054868886478,
+      "position_mm": 28.67755280381531,
+      "rotation_deg": 3.2524615789028193,
+      "gripper_mae": 0.04040070176196007,
+      "run_dir": "./train/extended/paired/joint_lr_low_20261022_153528_4ff587"
+    },
+    {
+      "space": "workspace",
+      "seed": 44,
+      "best_step": 400,
+      "validation_L1": 0.20130804521354023,
+      "position_mm": 25.102916492376117,
+      "rotation_deg": 0.06822509299748018,
+      "gripper_mae": 0.059922815163549276,
+      "run_dir": "./train/extended/paired/workspace_lr_low_20261022_155047_0d5308"
+    }
+  ],
+  "aggregation": {
+    "joint": {
+      "validation_L1": {
+        "mean": 0.1340772882210731,
+        "sample_std": 0.010572470134325634,
+        "values": [
+          0.1454164920514813,
+          0.13232482392287323,
+          0.12449054868886478
+        ]
+      },
+      "position_mm": {
+        "mean": 32.72186462293862,
+        "sample_std": 6.6457166057949015,
+        "values": [
+          29.09617088535024,
+          40.391870179650304,
+          28.67755280381531
+        ]
+      },
+      "rotation_deg": {
+        "mean": 3.8214551129523273,
+        "sample_std": 1.078289953642197,
+        "values": [
+          3.1468408369882725,
+          5.06506292296589,
+          3.2524615789028193
+        ]
+      },
+      "gripper_mae": {
+        "mean": 0.05014891960595926,
+        "sample_std": 0.009044732397126855,
+        "values": [
+          0.05177705089632183,
+          0.05826900615959588,
+          0.04040070176196007
+        ]
+      }
+    },
+    "workspace": {
+      "validation_L1": {
+        "mean": 0.19934207020723313,
+        "sample_std": 0.03112949444327499,
+        "values": [
+          0.16727618337020436,
+          0.2294419820379548,
+          0.20130804521354023
+        ]
+      },
+      "position_mm": {
+        "mean": 28.129346446253887,
+        "sample_std": 2.6360295644414093,
+        "values": [
+          29.36114862086723,
+          29.923974225518315,
+          25.102916492376117
+        ]
+      },
+      "rotation_deg": {
+        "mean": 0.05925240854107022,
+        "sample_std": 0.015615416112738931,
+        "values": [
+          0.041221347024217696,
+          0.0683107856015128,
+          0.06822509299748018
+        ]
+      },
+      "gripper_mae": {
+        "mean": 0.06824723673599259,
+        "sample_std": 0.010242609652147077,
+        "values": [
+          0.07968537059763477,
+          0.06513352444679374,
+          0.059922815163549276
+        ]
+      }
+    }
+  },
+  "selection": "Minimum full validation common-horizon L1 checkpoint for each seed",
+  "scope": "Same dataset and split; training randomness only, not independent test datasets"
+}

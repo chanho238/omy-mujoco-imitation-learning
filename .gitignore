@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# model weights and large training outputs
+*.safetensors
+*.pt
+*.pth
+outputs/
+wandb/

@@ -1,0 +1,12 @@
+# Core versions observed in the execution environment; not a complete lock file.
+# Install torch/torchvision with the CPU index shown in README.md first.
+torch==2.7.1
+torchvision==0.22.1
+lerobot==0.3.3
+mujoco==3.15.0
+pin==4.1.0
+opencv-python==5.0.0.93
+matplotlib
+numpy
+glfw
+tqdm

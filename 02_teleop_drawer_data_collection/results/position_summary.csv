@@ -1,0 +1,6 @@
+position,episodes,episode_count,frames,best_episode,best_drawer_cm
+center,0 5 6 7 8,5,514,8,10.92
+x_minus,1 9 10 11 12,5,528,12,15.34
+x_plus,2 13 14,3,314,14,15.71
+y_minus,3 15,2,256,15,15.98
+diagonal,4 16,2,410,16,15.73

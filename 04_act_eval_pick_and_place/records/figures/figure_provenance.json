@@ -1,0 +1,5 @@
+{
+  "cabinet_screenshots": "Three original user-provided cabinet operation screenshots. No numerical success rate is inferred from the screenshots.",
+  "new_environment_figure": "MJCF visualization reused after verifying every asset byte equals the current submitted asset. This is an environment illustration, not a manual demonstration or ACT rollout image.",
+  "data_figures": "Recomputed from the new keyboard_teleoperation metadata, 20-epoch training records and selected epoch_10 evaluation CSVs."
+}

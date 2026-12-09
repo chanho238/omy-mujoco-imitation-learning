@@ -1,0 +1,19 @@
+{
+  "weights_included": false,
+  "reason": "LMS attachment limit 32MB",
+  "restore_before_policy_evaluation": true,
+  "weights": [
+    {
+      "path": "train/cabinet_opening_formal_joint/epoch_20/model.safetensors",
+      "size_bytes": 206709012,
+      "sha256": "fd4536110e43c2f485bc5ee0b30001592b4172308d11206349d9f04917ceeaa9"
+    },
+    {
+      "path": "train/pick_place_joint/epoch_10/model.safetensors",
+      "size_bytes": 206709012,
+      "sha256": "7f8d589650292287984ef491201d968f527b197552bf5229c63533216e9514b6"
+    }
+  ],
+  "checkpoint_configs_included": true,
+  "raw_learning_dataset_included": false
+}

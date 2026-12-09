@@ -1,0 +1,29 @@
+<mujoco model="pick and place workspace">
+  <asset>
+    <material name="pp_table_mat" rgba="0.55 0.40 0.28 1"/>
+    <material name="pp_ball_mat" rgba="0.12 0.85 0.20 1"/>
+    <material name="pp_tray_mat" rgba="0.15 0.42 0.85 1"/>
+  </asset>
+  <worldbody>
+    <body name="pp_table" pos="0.13 -0.32 0.20">
+      <geom name="pp_table_top" type="box" size="0.25 0.16 0.02" material="pp_table_mat" friction="1.2 0.01 0.001"/>
+      <geom type="box" size="0.015 0.015 0.09" pos="-0.22 -0.15 -0.11" material="pp_table_mat"/>
+      <geom type="box" size="0.015 0.015 0.09" pos="0.22 -0.15 -0.11" material="pp_table_mat"/>
+      <geom type="box" size="0.015 0.015 0.09" pos="-0.22 0.15 -0.11" material="pp_table_mat"/>
+      <geom type="box" size="0.015 0.015 0.09" pos="0.22 0.15 -0.11" material="pp_table_mat"/>
+    </body>
+    <body name="pp_tray" pos="0.22 -0.32 0.22">
+      <geom name="pp_tray_bottom" type="box" size="0.075 0.07 0.0025" pos="0 0 0.0025" material="pp_tray_mat"/>
+      <geom type="box" size="0.005 0.07 0.025" pos="-0.075 0 0.025" material="pp_tray_mat"/>
+      <geom type="box" size="0.005 0.07 0.025" pos="0.075 0 0.025" material="pp_tray_mat"/>
+      <geom type="box" size="0.075 0.005 0.025" pos="0 -0.07 0.025" material="pp_tray_mat"/>
+      <geom type="box" size="0.075 0.005 0.025" pos="0 0.07 0.025" material="pp_tray_mat"/>
+      <site name="pp_goal" pos="0 0 0.03" size="0.045 0.04 0.001" type="box" rgba="0.2 0.7 1 0.3"/>
+    </body>
+    <body name="ball" pos="0.02 -0.32 0.245">
+      <freejoint name="pp_ball_free"/>
+      <geom name="ball_geom" type="sphere" size="0.025" mass="0.04" material="pp_ball_mat"
+            friction="2.0 0.02 0.002" condim="4" solref="0.01 1"/>
+    </body>
+  </worldbody>
+</mujoco>

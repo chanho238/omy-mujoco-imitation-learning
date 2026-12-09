@@ -1,0 +1,38 @@
+{
+  "report_pages": 9,
+  "report_sha256": "f09f5e67a1be7883376017f482ef468b46932160c0c29630ecbf7a7c62c593b6",
+  "reference_styles_identical": {
+    "Normal": true,
+    "Title": true,
+    "Heading 1": true,
+    "Heading 2": true,
+    "Caption": true
+  },
+  "all_pages_rendered_and_visually_checked": true,
+  "manual_dataset_train": [
+    30,
+    26004
+  ],
+  "manual_dataset_validation": [
+    5,
+    4386
+  ],
+  "cabinet_formal": [
+    21,
+    30
+  ],
+  "pick_place_formal": [
+    26,
+    30
+  ],
+  "selected_models": [
+    "train/cabinet_opening_formal_joint/epoch_20",
+    "train/pick_place_joint/epoch_10"
+  ],
+  "ACT_inference_or_rollout_rerun_during_packaging": false,
+  "package_profile": "LMS32MB",
+  "selected_weight_files_in_archive": false,
+  "selected_weight_files_preserved_separately": true,
+  "weight_manifest": "train/weights_manifest.json",
+  "original_result_records_preserved": true
+}

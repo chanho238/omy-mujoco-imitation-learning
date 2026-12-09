@@ -1,0 +1,12 @@
+{
+  "task": "pick_place",
+  "seed": 3020,
+  "checkpoint": "./train/pick_place_joint/epoch_10",
+  "planned_episodes": 30,
+  "completed_episodes": 30,
+  "successes": 26,
+  "success_rate": 0.8666666666666667,
+  "base_horizon_seconds": 30.0,
+  "success_definition": "bilateral grasp; lift>=0.305m; whole ball in tray; release; retreat>=0.08m; speed<0.05m/s; stable 0.5s",
+  "note": "same-range randomized initial positions; not out-of-distribution proof"
+}

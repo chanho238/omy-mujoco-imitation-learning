@@ -1,0 +1,143 @@
+{
+  "cabinet": {
+    "model_type": "act",
+    "input_features": {
+      "observation.wrist_image": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          256,
+          256
+        ]
+      },
+      "observation.state": {
+        "type": "STATE",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "output_features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "normalization_mapping": {
+      "VISUAL": "MEAN_STD",
+      "STATE": "MEAN_STD",
+      "ACTION": "MEAN_STD"
+    },
+    "normalization_tensor_names": [
+      "normalize_inputs.buffer_observation_state.mean",
+      "normalize_inputs.buffer_observation_state.std",
+      "normalize_inputs.buffer_observation_wrist_image.mean",
+      "normalize_inputs.buffer_observation_wrist_image.std",
+      "normalize_targets.buffer_action.mean",
+      "normalize_targets.buffer_action.std",
+      "unnormalize_outputs.buffer_action.mean",
+      "unnormalize_outputs.buffer_action.std"
+    ],
+    "check_scope": "file/header inspection only; no model load or simulator run",
+    "checkpoint": "train/cabinet_opening_formal_joint/epoch_20",
+    "result_csv": "results/cabinet_epoch_20_1793117981905376268.csv",
+    "evaluation": {
+      "completed": 30,
+      "successful": 21,
+      "success_rate_percent": 70.0,
+      "failed_episodes": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11,
+        19,
+        25,
+        28
+      ],
+      "successful_mean_sim_seconds": 18.738095238095237,
+      "successful_median_sim_seconds": 10.92
+    }
+  },
+  "pick_place": {
+    "model_type": "act",
+    "input_features": {
+      "observation.wrist_image": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          256,
+          256
+        ]
+      },
+      "observation.state": {
+        "type": "STATE",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "output_features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "normalization_mapping": {
+      "VISUAL": "MEAN_STD",
+      "STATE": "MEAN_STD",
+      "ACTION": "MEAN_STD"
+    },
+    "normalization_tensor_names": [
+      "normalize_inputs.buffer_observation_state.mean",
+      "normalize_inputs.buffer_observation_state.std",
+      "normalize_inputs.buffer_observation_wrist_image.mean",
+      "normalize_inputs.buffer_observation_wrist_image.std",
+      "normalize_targets.buffer_action.mean",
+      "normalize_targets.buffer_action.std",
+      "unnormalize_outputs.buffer_action.mean",
+      "unnormalize_outputs.buffer_action.std"
+    ],
+    "check_scope": "file/header inspection only; no model load or simulator run",
+    "checkpoint": "train/pick_place_joint/epoch_10",
+    "result_csv": "results/pick_place_epoch_10_1793354296962094825.csv",
+    "evaluation": {
+      "completed": 30,
+      "successful": 26,
+      "success_rate_percent": 86.66666666666667,
+      "failed_episodes": [
+        2,
+        14,
+        23,
+        28
+      ],
+      "successful_mean_sim_seconds": 15.626153846153846,
+      "successful_median_sim_seconds": 15.629999999999999
+    }
+  },
+  "manual_dataset": {
+    "train": {
+      "episodes": 30,
+      "frames": 26004,
+      "fps": 50,
+      "demo_source": "keyboard_teleoperation"
+    },
+    "val": {
+      "episodes": 5,
+      "frames": 4386,
+      "fps": 50,
+      "demo_source": "keyboard_teleoperation"
+    }
+  },
+  "submission_package": {
+    "profile": "LMS32MB",
+    "weights_included": false,
+    "weights_manifest": "train/weights_manifest.json",
+    "experiment_results_preserved": true
+  }
+}

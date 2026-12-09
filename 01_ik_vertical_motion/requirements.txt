@@ -1,0 +1,5 @@
+# Python 3.12에서 실행 검증한 직접 의존성입니다.
+# glfw, PyOpenGL 등 하위 의존성은 pip가 함께 설치합니다.
+mujoco==3.3.3
+numpy==2.3.5
+matplotlib==3.10.8

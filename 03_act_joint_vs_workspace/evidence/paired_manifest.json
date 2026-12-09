@@ -1,0 +1,27 @@
+{
+  "status": "verified",
+  "source_root": "./dataset/cabinet_opening_joint",
+  "target_root": "./dataset/cabinet_opening_paired_workspace",
+  "source_fingerprint": "dd0628038dcbfa13b94c20592c14a7013bc9aac6d3f6fc39cf98a5b328996d74",
+  "source_image_pixel_sha256": "f0926d110e2be76e68401b82711fd0ef629ba222932e67ddd95ac281a0291610",
+  "target_image_pixel_sha256": "f0926d110e2be76e68401b82711fd0ef629ba222932e67ddd95ac281a0291610",
+  "target_fingerprint": "9d761b694b8680ca7d2edd2cec13b38851c901005e6135215f6ef72867bcdec1",
+  "total_episodes": 3,
+  "total_frames": 2659,
+  "episode_lengths": [
+    758,
+    1370,
+    531
+  ],
+  "source_episodes": [
+    0,
+    1,
+    2
+  ],
+  "fps": 50,
+  "conversion": "state=FK(observed arm joint angles)+gripper; action=FK(commanded arm joint angles)+gripper",
+  "rotation_convention": "first two ROWS of rotation matrix flattened",
+  "frame": "URDF tcp_link; same frame as supplied Pinocchio collection code",
+  "max_reloaded_fk_component_error": 2.9799248624229335e-08,
+  "note": "Offline FK of commanded target differs from the original collector requested EE target if IK has residual error."
+}

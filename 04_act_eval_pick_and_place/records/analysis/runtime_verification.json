@@ -1,0 +1,15 @@
+{
+  "native_MJCF_compile": [
+    "scene.xml",
+    "scene_with_ball.xml",
+    "scene_pick_place.xml"
+  ],
+  "URDF_load": "passed",
+  "TCP_offset_consistency": "passed",
+  "new_task_predicate_and_hold_boundary": "passed",
+  "cabinet_predicate_and_hold_boundary": "passed",
+  "user_source_archives_fully_checked": true,
+  "weights_integrity_and_finiteness": "passed",
+  "ACT_inference_or_rollout_rerun": false,
+  "scope": "Source data, recorded results, scene compilation, kinematics, synthetic success-predicate tests and file checks. No new policy success-rate experiment."
+}

@@ -1,0 +1,90 @@
+{
+  "cabinet": {
+    "source": "results/cabinet_epoch_20_1793117981905376268.csv",
+    "completed": 30,
+    "successes": 21,
+    "success_rate": 0.7,
+    "mean_success_seconds": 18.738095238095237,
+    "median_success_seconds": 10.92,
+    "min_success_seconds": 5.72,
+    "max_success_seconds": 56.4
+  },
+  "pick_place_manual": {
+    "source": "results/pick_place_epoch_10_1793354296962094825.csv",
+    "completed": 30,
+    "successes": 26,
+    "success_rate": 0.8666666666666667,
+    "mean_success_seconds": 15.626153846153846,
+    "median_success_seconds": 15.629999999999999,
+    "min_success_seconds": 15.3,
+    "max_success_seconds": 15.9
+  },
+  "checkpoint_development": {
+    "epoch_10": {
+      "source": "results/pick_place_epoch_10_1793350671264494399.csv",
+      "completed": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "mean_success_seconds": 15.886666666666667,
+      "median_success_seconds": 15.9,
+      "min_success_seconds": 15.86,
+      "max_success_seconds": 15.9
+    },
+    "best_epoch_11": {
+      "source": "results/pick_place_epoch_best_1793350326324922788.csv",
+      "completed": 3,
+      "successes": 1,
+      "success_rate": 0.3333333333333333,
+      "mean_success_seconds": 17.86,
+      "median_success_seconds": 17.86,
+      "min_success_seconds": 17.86,
+      "max_success_seconds": 17.86
+    },
+    "epoch_15": {
+      "source": "results/pick_place_epoch_15_1793351238312770081.csv",
+      "completed": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "mean_success_seconds": 15.54,
+      "median_success_seconds": 15.0,
+      "min_success_seconds": 14.76,
+      "max_success_seconds": 16.86
+    },
+    "epoch_20": {
+      "source": "results/pick_place_epoch_20_1793349892392568560.csv",
+      "completed": 3,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_success_seconds": null,
+      "median_success_seconds": null,
+      "min_success_seconds": null,
+      "max_success_seconds": null
+    }
+  },
+  "manual_dataset": {
+    "train": {
+      "episodes": 30,
+      "frames": 26004,
+      "fps": 50,
+      "source": "keyboard_teleoperation"
+    },
+    "val": {
+      "episodes": 5,
+      "frames": 4386,
+      "fps": 50,
+      "source": "keyboard_teleoperation"
+    }
+  },
+  "training": {
+    "completed_epochs": 20,
+    "selected_epoch": 10,
+    "selected_train_loss": 0.08541703203381015,
+    "selected_validation_mae_rad": 0.025156864797133457,
+    "train_loss_reduction_at_selected_epoch": 0.8987021245321046,
+    "minimum_validation": {
+      "epoch": "11",
+      "train_loss": "0.08396190855067026",
+      "val_joint_mae_rad": "0.02449307199655193"
+    }
+  }
+}
