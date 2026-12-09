@@ -5,7 +5,15 @@
 
 ![서랍 위치별 열기](evidence/drawer_opening_4positions.png)
 
-<img src="../docs/drawer_wrist_ep16.gif" width="256" alt="손목 카메라 시범"/>
+<table>
+  <tr>
+    <td align="center"><img src="../docs/drawer_wrist_ep14.gif" width="220" alt="손목 카메라 시범 (x_plus)"/><br/><sub>서랍 위치: x_plus</sub></td>
+    <td align="center"><img src="../docs/drawer_wrist_ep15.gif" width="220" alt="손목 카메라 시범 (y_minus)"/><br/><sub>서랍 위치: y_minus</sub></td>
+    <td align="center"><img src="../docs/drawer_wrist_ep16.gif" width="220" alt="손목 카메라 시범 (diagonal)"/><br/><sub>서랍 위치: diagonal</sub></td>
+  </tr>
+</table>
+
+<sub>키보드 원격조작으로 서랍을 여는 시범을 손목 카메라로 본 장면입니다.</sub>
 
 ## 직접 구현한 부분
 

@@ -29,7 +29,15 @@ MuJoCo 시뮬레이터에서 ROBOTIS OMY 로봇팔을 다루며, **역기구학 
 
 **02 · 원격조작 데이터 수집**
 
-<img src="docs/drawer_wrist_ep16.gif" width="256" alt="손목 카메라로 본 서랍 열기 시범"/>
+<table>
+  <tr>
+    <td align="center"><img src="docs/drawer_wrist_ep14.gif" width="220" alt="손목 카메라 시범 (x_plus)"/><br/><sub>서랍 위치: x_plus</sub></td>
+    <td align="center"><img src="docs/drawer_wrist_ep15.gif" width="220" alt="손목 카메라 시범 (y_minus)"/><br/><sub>서랍 위치: y_minus</sub></td>
+    <td align="center"><img src="docs/drawer_wrist_ep16.gif" width="220" alt="손목 카메라 시범 (diagonal)"/><br/><sub>서랍 위치: diagonal</sub></td>
+  </tr>
+</table>
+
+<sub>키보드 원격조작으로 서랍을 여는 시범을 손목 카메라로 본 장면입니다.</sub>
 
 ## 실행 환경
 
